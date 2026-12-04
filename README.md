@@ -1,6 +1,6 @@
 # US Colleges and Universities: IPEDS Directory 2026 Edition
 
-6,072 US colleges, universities, community colleges and career schools from the federal IPEDS directory file HD2024 of the National Center for Education Statistics, the newest directory NCES publishes (collection year 2024 to 25). 5,924 institutions were active in that year; the other 148 rows are closed or merged institutions and system offices, kept with their status so the file joins to older data. 5,905 active institutions list a website and 5,203 an admissions page. Every row links to the institution's College Navigator record.
+6,072 US colleges, universities, community colleges and career schools from the federal IPEDS directory file HD2024 of the National Center for Education Statistics (collection year 2024 to 25). 5,924 institutions were active in that year; the other 148 rows are closed or merged institutions and system offices, kept with their status so the file joins to older data. 5,905 active institutions list a website and 5,203 an admissions page. Every row links to the institution's College Navigator record.
 
 EdTech, enrollment marketing, student lending and campus services teams use it to build their full market list by state, sector and size, and to join their CRM to the federal UNITID, EIN and OPE ID.
 
